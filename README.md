@@ -1,7 +1,13 @@
 # 👩‍🍳 SPICESNAP_IMAGE-TO-RECIPE
 
-A simple recipe website that lets you explore vegetarian dishes from across India, built with HTML, CSS and JavaScript.
+## 📖 About the Project
+spicesnap is a recipe website that showcases popular vegetarian dishes from four regions of India. Visitors choose a region, browse dish cards and flip a card to read its ingredients and cooking method. The project was built to practise front-end web development.
 
+## 🎯 Objectives
+- Present regional Indian recipes in a simple, attractive way
+- Make navigation between pages easy
+- Practise HTML, CSS and JavaScript in one complete project
+  
 ## ✨ Features
 
 - Login and sign up pages (front-end demo)
@@ -12,11 +18,16 @@ A simple recipe website that lets you explore vegetarian dishes from across Indi
 - Contact form (front-end demo)
 - Logout option in the home page navbar
 
-## 🛠️ Built With
+## ⚙️ How It Works
+1. Log in, or create an account from the Sign Up link.
+2. On the home page, click the search box to pick a region.
+3. Click a dish card to see its recipe.
+4. Click it again to flip it back.
 
-- HTML5
-- CSS3 (Flexbox and 3D transforms)
-- JavaScript
+## 🛠️ Technologies
+- **HTML5** for page structure
+- **CSS3** for layout, background images and flip animation
+- **JavaScript** for the dropdown, flip cards and form checks
 
 ## 📁 Project Structure
 
@@ -35,6 +46,24 @@ A simple recipe website that lets you explore vegetarian dishes from across Indi
 ├── script.js
 └── ASSETS_ITR/
 ```
+
+## Screenshot
+
+Signup page
+<img width="488" height="676" alt="Signup page" src="https://github.com/user-attachments/assets/a0ff66fc-4b7e-4bf2-bcfe-c039966925cf" />
+
+Login page
+<img width="1026" height="625" alt="Login page" src="https://github.com/user-attachments/assets/7afc62cb-3849-4d82-9fef-c6bddafa4adf" />
+
+Home page
+
+<img width="1157" height="567" alt="Home page" src="https://github.com/user-attachments/assets/3d002f87-2f42-4aa1-86d9-5352caa56423" />
+
+
+
+Contact page 
+<img width="875" height="761" alt="Contact page" src="https://github.com/user-attachments/assets/159db2ad-5c25-4aa9-aa7b-3743b39bb929" />
+
 
 ## 🚀 How to Run
 
