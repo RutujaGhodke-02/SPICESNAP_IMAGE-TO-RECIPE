@@ -66,11 +66,12 @@ About page
 <img width="1917" height="887" alt="About page" src="https://github.com/user-attachments/assets/dc3e4a17-f995-4b43-9122-4f0b91308ed8" />
 
 Menu page 
+
 <img width="1827" height="891" alt="Menu page" src="https://github.com/user-attachments/assets/dbe28bc9-f7e5-4db0-b208-91b6c2dd7d3f" />
 
 Menu page Options
 
-<img width="1827" height="891" alt="Menu page" src="https://github.com/user-attachments/assets/7051bd85-e4c6-44b3-80f0-471b78c61913" />
+<img width="1655" height="906" alt="Menu page Options" src="https://github.com/user-attachments/assets/16064276-e67e-4fa9-884e-e65d679047eb" />
 
 <img width="1843" height="862" alt="Menu page Options2" src="https://github.com/user-attachments/assets/ed32da23-04c2-4e2e-8eec-cf1bd93406c8" />
 
