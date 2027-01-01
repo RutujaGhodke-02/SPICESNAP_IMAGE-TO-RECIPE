@@ -1,4 +1,4 @@
-# 👩‍🍳 spicesnap
+# 👩‍🍳 SPICESNAP_IMAGE-TO-RECIPE
 
 A simple recipe website that lets you explore vegetarian dishes from across India, built with HTML, CSS and JavaScript.
 
