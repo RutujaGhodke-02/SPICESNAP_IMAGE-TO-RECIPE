@@ -47,21 +47,35 @@ spicesnap is a recipe website that showcases popular vegetarian dishes from four
 └── ASSETS_ITR/
 ```
 
-## Screenshot
+## 📸 Screenshot
 
 Signup page
+
 <img width="488" height="676" alt="Signup page" src="https://github.com/user-attachments/assets/a0ff66fc-4b7e-4bf2-bcfe-c039966925cf" />
 
 Login page
+
 <img width="1026" height="625" alt="Login page" src="https://github.com/user-attachments/assets/7afc62cb-3849-4d82-9fef-c6bddafa4adf" />
 
 Home page
 
 <img width="1157" height="567" alt="Home page" src="https://github.com/user-attachments/assets/3d002f87-2f42-4aa1-86d9-5352caa56423" />
 
+About page 
 
+<img width="1917" height="887" alt="About page" src="https://github.com/user-attachments/assets/dc3e4a17-f995-4b43-9122-4f0b91308ed8" />
 
-Contact page 
+Menu page 
+<img width="1827" height="891" alt="Menu page" src="https://github.com/user-attachments/assets/dbe28bc9-f7e5-4db0-b208-91b6c2dd7d3f" />
+
+Menu page Options
+
+<img width="1827" height="891" alt="Menu page" src="https://github.com/user-attachments/assets/7051bd85-e4c6-44b3-80f0-471b78c61913" />
+
+<img width="1843" height="862" alt="Menu page Options2" src="https://github.com/user-attachments/assets/ed32da23-04c2-4e2e-8eec-cf1bd93406c8" />
+
+Contact page
+
 <img width="875" height="761" alt="Contact page" src="https://github.com/user-attachments/assets/159db2ad-5c25-4aa9-aa7b-3743b39bb929" />
 
 
