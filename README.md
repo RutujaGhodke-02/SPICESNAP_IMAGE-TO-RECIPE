@@ -75,6 +75,10 @@ Menu page Options
 
 <img width="1843" height="862" alt="Menu page Options2" src="https://github.com/user-attachments/assets/ed32da23-04c2-4e2e-8eec-cf1bd93406c8" />
 
+Recipes 
+
+<img width="1593" height="576" alt="Recipes" src="https://github.com/user-attachments/assets/9bddcab6-c61e-4c4b-b214-9827dc7ce0fc" />
+
 Contact page
 
 <img width="875" height="761" alt="Contact page" src="https://github.com/user-attachments/assets/159db2ad-5c25-4aa9-aa7b-3743b39bb929" />
