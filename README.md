@@ -42,9 +42,6 @@ A simple recipe website that lets you explore vegetarian dishes from across Indi
 2. Open `Itr_login_page.html` in your browser.
 3. Enter any username and a password of at least 4 characters.
 
-## ⚠️ Note
-
-This is a front-end project. Accounts and messages are not saved or sent.
 
 ## 🔮 Future Scope
 
