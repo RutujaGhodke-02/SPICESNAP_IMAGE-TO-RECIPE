@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | spicesnap</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .search { position: relative; width: 280px; max-width: 100%; }
+    .search input { width: 100%; }
+    .dropdown { display: none; position: absolute; top: 100%; left: 0; width: 100%; background: #fff; z-index: 10; }
+    .dropdown.show { display: block; }
+    .dropdown a { display: block; padding: 12px 20px; color: #111; text-align: left; text-decoration: none; }
+    .dropdown a:hover { background: #ff4500; color: #fff; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">👩‍🍳spicesnap</div>
+    <ul>
+      <li><a href="Itr_home_page.html">HOME</a></li>
+      <li><a href="Itr_about_page.html">ABOUT</a></li>
+      <li><a href="Itr_menu_page.html">MENU</a></li>
+      <li><a href="Itr_contact_page.html">CONTACT</a></li>
+      <li><a href="Itr_login_page.html" onclick="return confirm('Do you want to log out?');">LOGOUT</a></li>
+    </ul>
+  </nav>
+
+  <div class="center">
+    <h3>Welcome to spicesnap</h3>
+    <h1>Rich Healthy and Natural Food</h1>
+    <p>spicesnap brings you tasty recipes from all over India.</p>
+    <form id="searchForm">
+      <div class="search">
+        <input type="text" id="food" placeholder="search food" aria-label="Search food" autocomplete="off" required>
+        <div class="dropdown" id="dropdown">
+          <a href="north.html">NORTH</a>
+          <a href="south.html">SOUTH</a>
+          <a href="east.html">EAST</a>
+          <a href="west.html">WEST</a>
+        </div>
+      </div>
+      <button type="submit">Submit</button>
+    </form>
+    <p id="result" aria-live="polite"></p>
+  </div>
+
+  <script>
+    const recipes = {
+      "poha": "Rinse poha, temper mustard seeds, onion and turmeric, then mix and steam.",
+      "dosa": "Spread fermented batter on a hot pan and cook until crisp.",
+      "paneer tikka": "Marinate paneer in spiced curd, then grill until golden."
+    };
+
+    const input = document.getElementById("food");
+    const dropdown = document.getElementById("dropdown");
+
+    input.addEventListener("focus", () => dropdown.classList.add("show"));
+    input.addEventListener("click", () => dropdown.classList.add("show"));
+    input.addEventListener("input", () => dropdown.classList.toggle("show", input.value === ""));
+
+    document.addEventListener("click", e => {
+      if (!e.target.closest(".search")) dropdown.classList.remove("show");
+    });
+
+    document.getElementById("searchForm").onsubmit = function (e) {
+      e.preventDefault();
+      dropdown.classList.remove("show");
+      const name = input.value.trim().toLowerCase();
+      document.getElementById("result").textContent =
+        recipes[name] || "Recipe not found. Try poha, dosa or paneer tikka.";
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Indian Veg Food | spicesnap</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    h1 { text-align: center; margin: 30px 20px; }
+    .grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 25px; padding: 0 20px; }
+    .card { width: 280px; height: 360px; padding: 0; background: none; perspective: 1000px; }
+    .card:hover { background: none; }
+    .inner { display: block; position: relative; width: 100%; height: 100%; transition: transform .7s; transform-style: preserve-3d; }
+    .card.flipped .inner { transform: rotateY(180deg); }
+    .front, .rear { position: absolute; inset: 0; display: flex; flex-direction: column; backface-visibility: hidden; -webkit-backface-visibility: hidden; background: #fff; color: #111; }
+    .front img { width: 100%; height: 300px; object-fit: cover; }
+    .front b { margin: auto; font-size: 20px; }
+    .rear { transform: rotateY(180deg); padding: 18px; text-align: left; overflow-y: auto; font-size: 15px; line-height: 1.5; background: linear-gradient(160deg, #fffaf0, #f5e6c8); color: #3b2a1a; border: 2px solid #d9b97c; }
+    .rear span { display: block; margin-top: 10px; }
+    .rear > b { font-size: 19px; color: #8a3b12; }
+    .back { display: block; width: max-content; margin: 30px auto; padding: 12px 28px; background: blue; color: #fff; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <h1>North Indian Veg Food</h1>
+  <div class="grid" id="grid"></div>
+  <a class="back" href="Itr_menu_page.html">← Back to Menu</a>
+
+  <script>
+    const dishes = [
+      ["Paneer Butter Masala", "https://www.cookwithmanali.com/wp-content/uploads/2019/05/Paneer-Butter-Masala.jpg", "Paneer, tomato, onion, cashew, butter, cream, spices", "Cube the paneer and soak it in warm water. Saute onion, tomato and cashews in butter until soft. Cool the mixture and blend it into a smooth paste. Simmer the paste with chilli powder, garam masala and salt. Add the paneer and cream, then cook for five minutes."],
+      ["Chole Bhature", "https://instacuppastore.com/cdn/shop/articles/blog-chole-bhature-recipe-cover.jpg?v=1794273203", "Chickpeas, onion, tomato, flour, curd, oil, spices", "Soak the chickpeas overnight. Pressure cook them until completely soft. Fry onion, tomato and chole masala, then simmer the chickpeas in it. Knead flour with curd and salt and rest the dough for two hours. Roll into ovals and deep fry until puffed and golden."],
+      ["Rajma Chawal", "https://i.pinimg.com/564x/c4/51/89/c45189825c235214ab860d8ef15dbf02.jpg", "Kidney beans, onion, tomato, ginger, garlic, rice, spices", "Soak the kidney beans overnight and throw away the water. Pressure cook them in fresh water until completely soft. Fry onion, ginger and garlic until golden. Add tomato and spices, then simmer the beans for twenty minutes. Serve hot over steamed rice."],
+      ["Dal Makhani", "https://t3.ftcdn.net/jpg/08/49/52/72/360_F_849527258_uZ2uxCidsx9OMIPajT1U7SGmQd5aqwhq.jpg", "Black urad dal, rajma, butter, cream, tomato, spices", "Soak the urad dal and rajma overnight. Pressure cook them until very soft. Cook tomato, ginger and garlic in butter. Add the dal and simmer on low heat for thirty minutes, stirring often. Finish with cream and a little more butter."],
+      ["Aloo Paratha", "https://t3.ftcdn.net/jpg/03/11/83/32/360_F_311833240_5nDsLRC9KAEuzrQzzcwYXVCyQPv5ltfh.jpg", "Wheat flour, potato, chilli, coriander, ghee", "Knead a soft wheat dough and let it rest. Boil and mash the potatoes. Mix in chilli, coriander and salt. Stuff the filling into dough balls and roll them out gently. Roast on a hot tawa with ghee until both sides are golden."],
+      ["Palak Paneer", "https://img.magnific.com/free-photo/flat-lay-pakistani-food-arrangement_23-2148825110.jpg?semt=ais_hybrid&w=740&q=80", "Spinach, paneer, onion, garlic, green chilli, spices", "Wash the spinach well. Blanch it for two minutes and cool it in cold water. Blend it with green chilli into a puree. Fry onion and garlic, then add the puree and spices. Stir in the paneer and simmer for five minutes."],
+      ];
+
+    const grid = document.getElementById("grid");
+
+    dishes.forEach(function ([name, image, items, method]) {
+      const card = document.createElement("button");
+      card.className = "card";
+      card.innerHTML = `
+        <span class="inner">
+          <span class="front"><img src="${image}" alt="${name}"><b>${name}</b></span>
+          <span class="rear">
+            <b>${name}</b>
+            <span><b>Ingredients:</b> ${items}</span>
+            <span><b>Method:</b> ${method}</span>
+          </span>
+        </span>`;
+      card.onclick = () => {
+        document.querySelectorAll(".card.flipped").forEach(other => {
+          if (other !== card) other.classList.remove("flipped");
+        });
+        card.classList.toggle("flipped");
+      };
+      grid.appendChild(card);
+    });
+  </script>
+</body>
+</html>

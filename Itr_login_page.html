@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | spicesnap</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="center">
+    <div class="logo">👩‍🍳spicesnap</div>
+    <h1>Login</h1>
+    <form id="loginForm">
+      <input type="text" placeholder="username" aria-label="Username" required>
+      <input type="password" placeholder="password" aria-label="Password" minlength="4" required>
+      <button type="submit">Login</button>
+    </form>
+    <p>Don't have an account?
+      <a href="Itr_signup_page.html" style="color:#ff4500; font-weight:bold;">Sign Up</a>
+    </p>
+  </div>
+
+  <script>
+    document.getElementById("loginForm").onsubmit = function (e) {
+      e.preventDefault();
+      window.location.href = "Itr_home_page.html";
+    };
+  </script>
+</body>
+</html>

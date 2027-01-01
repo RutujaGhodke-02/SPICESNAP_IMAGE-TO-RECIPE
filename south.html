@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>South Indian Veg Food | spicesnap</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    h1 { text-align: center; margin: 30px 20px; }
+    .grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 25px; padding: 0 20px; }
+    .card { width: 280px; height: 360px; padding: 0; background: none; perspective: 1000px; }
+    .card:hover { background: none; }
+    .inner { display: block; position: relative; width: 100%; height: 100%; transition: transform .7s; transform-style: preserve-3d; }
+    .card.flipped .inner { transform: rotateY(180deg); }
+    .front, .rear { position: absolute; inset: 0; display: flex; flex-direction: column; backface-visibility: hidden; -webkit-backface-visibility: hidden; background: #fff; color: #111; }
+    .front img { width: 100%; height: 300px; object-fit: cover; }
+    .front b { margin: auto; font-size: 20px; }
+    .rear { transform: rotateY(180deg); padding: 18px; text-align: left; overflow-y: auto; font-size: 15px; line-height: 1.5; background: linear-gradient(160deg, #fffaf0, #f5e6c8); color: #3b2a1a; border: 2px solid #d9b97c; }
+    .rear span { display: block; margin-top: 10px; }
+    .rear > b { font-size: 19px; color: #8a3b12; }
+    .back { display: block; width: max-content; margin: 30px auto; padding: 12px 28px; background: blue; color: #fff; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <h1>South Indian Veg Food</h1>
+  <div class="grid" id="grid"></div>
+  <a class="back" href="Itr_menu_page.html">← Back to Menu</a>
+
+  <script>
+        const dishes = [
+      ["Masala Dosa", "https://images.pexels.com/photos/12392915/pexels-photo-12392915.jpeg", "Rice, urad dal, potato, onion, mustard seeds", "Soak rice and urad dal for six hours. Grind them and ferment the batter overnight. Cook boiled potato with onion, mustard seeds and turmeric. Spread the batter thinly on a hot tawa. Add the filling, fold and serve."],
+      ["Idli Sambar", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfNzt2YIyssfvabnbcrAWsQjq5iYcjrwX1owQSSfp0QFtflGM9JxXodrfW&s=10", "Idli batter, toor dal, vegetables, tamarind, sambar powder", "Pour fermented batter into greased moulds. Steam the idlis for about twelve minutes. Pressure cook the toor dal until soft. Boil vegetables with tamarind and sambar powder. Add the dal, simmer and serve with the idlis."],
+      ["Medu Vada", "https://static.vecteezy.com/system/resources/previews/071/434/640/large_2x/realistic-indian-medu-vada-served-with-sambar-and-chutney-traditional-south-indian-breakfast-photo.jpg", "Urad dal, pepper, curry leaves, ginger, oil", "Soak urad dal for four hours. Grind it into a thick, fluffy batter with little water. Mix in pepper, ginger and curry leaves. Shape into rings with wet hands. Deep fry until crisp and golden."],
+      ["Ven Pongal", "https://t3.ftcdn.net/jpg/06/32/64/50/360_F_632645068_Wd9eiHypAaKAULQztjjjlb50n7c4mjpF.jpg", "Rice, moong dal, pepper, cumin, ghee, cashew", "Dry roast the moong dal lightly. Wash it together with the rice. Pressure cook both until soft and mushy. Fry pepper, cumin, ginger and cashews in ghee. Mix the tempering into the rice and serve hot."],
+      ["Lemon Rice", "https://www.cookwithmanali.com/wp-content/uploads/2016/01/South-Indian-Lemon-Rice-Recipe.jpg", "Cooked rice, lemon, peanuts, mustard seeds, curry leaves", "Cook the rice and let it cool. Heat oil and splutter the mustard seeds. Add peanuts, chillies and curry leaves. Stir in turmeric and salt. Switch off the heat, add lemon juice and mix with the rice."],
+      ["Mysore Pak", "https://media.istockphoto.com/id/499045932/photo/mysore-pak.jpg?s=612x612&w=0&k=20&c=RGJzhT4DPJLLqX0LVwhDpNlxD7GtjSyZLguKh8uLAiY=", "Gram flour, sugar, ghee, water", "Roast the gram flour lightly and sieve it. Boil sugar and water into a one string syrup. Stir in the flour without forming lumps. Add hot ghee a little at a time while stirring. Pour into a greased tray, cool slightly and cut."]
+    ];
+
+    const grid = document.getElementById("grid");
+
+    dishes.forEach(function ([name, image, items, method]) {
+      const card = document.createElement("button");
+      card.className = "card";
+      card.innerHTML = `
+        <span class="inner">
+          <span class="front"><img src="${image}" alt="${name}"><b>${name}</b></span>
+          <span class="rear">
+            <b>${name}</b>
+            <span><b>Ingredients:</b> ${items}</span>
+            <span><b>Method:</b> ${method}</span>
+          </span>
+        </span>`;
+      card.onclick = () => {
+        document.querySelectorAll(".card.flipped").forEach(other => {
+          if (other !== card) other.classList.remove("flipped");
+        });
+        card.classList.toggle("flipped");
+      };
+      grid.appendChild(card);
+    });
+  </script>
+</body>
+</html>

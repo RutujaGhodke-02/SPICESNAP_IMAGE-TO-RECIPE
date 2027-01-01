@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | spicesnap</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .box { width: min(500px, 92%); margin: 30px auto; padding: 25px; background: #fff; border-radius: 8px; }
+    .box h2 { color: #7b2ff7; margin-bottom: 15px; font-size: 20px; }
+    .box form { align-items: stretch; }
+    .box input, .box textarea { width: 100%; padding: 14px; border: none; background: #f5deb3; font: inherit; color: #111; }
+    .box textarea { height: 110px; resize: vertical; }
+    .box button { align-self: center; background: red; border-radius: 30px; padding: 10px 40px; }
+    #status { color: green; text-align: center; margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">👩‍🍳spicesnap</div>
+  </nav>
+
+  <div class="box">
+    <h2>GET IN TOUCH</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" aria-label="Name" required>
+      <input type="email" placeholder="Your Email" aria-label="Email" required>
+      <input type="tel" placeholder="Your Phone no" aria-label="Phone" pattern="[0-9]{10}" title="Enter 10 digits" required>
+      <textarea placeholder="Your Message" aria-label="Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p id="status" aria-live="polite"></p>
+  </div>
+
+  <div style="text-align:center; padding-bottom:40px;">
+  <a href="Itr_home_page.html"
+     style="display:inline-block; padding:12px 28px; background:blue; color:#fff; text-decoration:none;">
+     ← Back
+  </a>
+</div>
+
+  <script>
+    document.getElementById("contactForm").onsubmit = function (e) {
+      e.preventDefault();
+      document.getElementById("status").textContent = "Thank you! Your demo message was received.";
+      e.target.reset();
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>East Indian Veg Food | spicesnap</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    h1 { text-align: center; margin: 30px 20px; }
+    .grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 25px; padding: 0 20px; }
+    .card { width: 280px; height: 360px; padding: 0; background: none; perspective: 1000px; }
+    .card:hover { background: none; }
+    .inner { display: block; position: relative; width: 100%; height: 100%; transition: transform .7s; transform-style: preserve-3d; }
+    .card.flipped .inner { transform: rotateY(180deg); }
+    .front, .rear { position: absolute; inset: 0; display: flex; flex-direction: column; backface-visibility: hidden; -webkit-backface-visibility: hidden; background: #fff; color: #111; }
+    .front img { width: 100%; height: 300px; object-fit: cover; }
+    .front b { margin: auto; font-size: 20px; }
+    .rear { transform: rotateY(180deg); padding: 18px; text-align: left; overflow-y: auto; font-size: 15px; line-height: 1.5; background: linear-gradient(160deg, #fffaf0, #f5e6c8); color: #3b2a1a; border: 2px solid #d9b97c; }
+    .rear span { display: block; margin-top: 10px; }
+    .rear > b { font-size: 19px; color: #8a3b12; }
+    .back { display: block; width: max-content; margin: 30px auto; padding: 12px 28px; background: blue; color: #fff; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <h1>East Indian Veg Food</h1>
+  <div class="grid" id="grid"></div>
+  <a class="back" href="Itr_menu_page.html">← Back to Menu</a>
+
+  <script>
+        const dishes = [
+      ["Rasgulla", "https://i.pinimg.com/736x/37/cb/d5/37cbd5945b0947a3d48e99e4ca6622b8.jpg", "Milk, lemon juice, sugar, water", "Boil the milk and curdle it with lemon juice. Strain and rinse the chhena in cold water. Knead it until smooth. Roll it into small balls. Boil them in thin sugar syrup for fifteen minutes."],
+      ["Litti Chokha", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSspnekSiP4pk47W-MisX-VoSTARtWY0J42f3IarAgJiBfXHSYGp5_dEyU&s=10", "Wheat flour, sattu, brinjal, tomato, potato, mustard oil", "Knead a firm wheat dough. Mix sattu with spices, lemon and mustard oil. Stuff the mixture into dough balls. Bake them until crisp and browned. Serve with mashed roasted brinjal, tomato and potato."],
+      ["Veg Momos", "https://i.pinimg.com/originals/f0/c5/80/f0c5801a29dff94ecd9a92e6c1b1307c.jpg", "Flour, cabbage, carrot, onion, garlic", "Knead a smooth dough and let it rest. Chop the vegetables very finely. Saute them with garlic, salt and pepper. Fill thin dough rounds and pleat the edges. Steam for ten to twelve minutes."],
+      ["Chhena Poda", "https://www.secondrecipe.com/wp-content/uploads/2020/03/chenna-poda-air-fryer-1.jpg", "Chhena, sugar, semolina, cardamom, ghee", "Knead fresh chhena with sugar. Add semolina and cardamom. Grease a baking tin with ghee. Pour in the mixture and level it. Bake until the top turns deep brown, then cool and slice."],
+      ["Mishti Doi", "https://bakewithshivesh.com/wp-content/uploads/2023/04/mishti-doi-scaled.jpg", "Milk, jaggery, curd starter", "Boil the milk until it reduces and thickens. Let it cool slightly. Stir in the melted jaggery. When lukewarm, whisk in the curd starter. Keep it warm until set, then chill."],
+      ["Aloo Posto", "https://i0.wp.com/onewholesomemeal.com/wp-content/uploads/2020/03/Aaloo-Posto-1.jpg?fit=580%2C725&ssl=1", "Potato, poppy seeds, green chilli, mustard oil", "Soak the poppy seeds in warm water. Grind them with green chilli into a paste. Fry cubed potatoes in mustard oil. Add the paste, salt and a little water. Cover and cook until the potatoes are soft."]
+    ];
+
+    const grid = document.getElementById("grid");
+
+    dishes.forEach(function ([name, image, items, method]) {
+      const card = document.createElement("button");
+      card.className = "card";
+      card.innerHTML = `
+        <span class="inner">
+          <span class="front"><img src="${image}" alt="${name}"><b>${name}</b></span>
+          <span class="rear">
+            <b>${name}</b>
+            <span><b>Ingredients:</b> ${items}</span>
+            <span><b>Method:</b> ${method}</span>
+          </span>
+        </span>`;
+      card.onclick = () => {
+        document.querySelectorAll(".card.flipped").forEach(other => {
+          if (other !== card) other.classList.remove("flipped");
+        });
+        card.classList.toggle("flipped");
+      };
+      grid.appendChild(card);
+    });
+  </script>
+</body>
+</html>

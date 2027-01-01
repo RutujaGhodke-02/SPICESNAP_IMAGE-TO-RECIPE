@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu | spicesnap</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .menu { width: min(900px, 92%); margin: 20px auto; text-align: center; }
+    .menu h1 { font-size: clamp(36px, 5vw, 64px); }
+    .regions { display: flex; flex-direction: column; align-items: center; gap: 4vh; margin: 5vh 0; }
+    .regions a {
+      width: min(500px, 100%);
+      padding: 3.5vh 20px;
+      border-radius: 50px;
+      background: linear-gradient(90deg, #7fe7d9, #4fd1c5);
+      color: #111;
+      text-decoration: none;
+      font-size: clamp(22px, 2.5vw, 32px);
+      font-weight: bold;
+      letter-spacing: 4px;
+      box-shadow: 0 0 20px rgba(95, 216, 205, .6);
+      transition: transform .2s;
+    }
+    .regions a:hover { transform: scale(1.04); }
+    .back { display: inline-block; margin-bottom: 30px; padding: 12px 28px; background: #ff4500; color: #fff; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">👩‍🍳spicesnap</div>
+  </nav>
+
+  <div class="menu">
+    <h1>Our Menu</h1>
+    <div class="regions">
+      <a href="north.html">NORTH</a>
+      <a href="south.html">SOUTH</a>
+      <a href="east.html">EAST</a>
+      <a href="west.html">WEST</a>
+    </div>
+    <a class="back" href="Itr_home_page.html">← Back</a>
+  </div>
+</body>
+</html>

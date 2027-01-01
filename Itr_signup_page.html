@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | spicesnap</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="center">
+    <div class="logo">👩‍🍳spicesnap</div>
+    <h1>Sign Up</h1>
+    <form id="signupForm">
+      <input type="text" placeholder="username" aria-label="Username" required>
+      <input type="email" placeholder="email" aria-label="Email" required>
+      <input type="password" id="password" placeholder="password" aria-label="Password" minlength="4" required>
+      <input type="password" id="confirmPassword" placeholder="confirm password" aria-label="Confirm password" required>
+      <button type="submit">Sign Up</button>
+    </form>
+    <p id="message" aria-live="polite"></p>
+    <p>Already have an account?
+      <a href="Itr_login_page.html" style="color:#ff4500; font-weight:bold;">Login</a>
+    </p>
+  </div>
+
+  <script>
+    document.getElementById("signupForm").onsubmit = function (e) {
+      e.preventDefault();
+      const password = document.getElementById("password").value;
+      const confirmPassword = document.getElementById("confirmPassword").value;
+
+      if (password !== confirmPassword) {
+        document.getElementById("message").textContent = "Passwords do not match.";
+        return;
+      }
+
+      alert("Sign up successful! Please log in.");
+      window.location.href = "Itr_login_page.html";
+    };
+  </script>
+</body>
+</html>
